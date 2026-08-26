@@ -1,9 +1,9 @@
 import "./styles.css";
 
 const fixture = {
-  ref: "tag: release",
-  revision: "1.0.0-tag",
-  message: "This page was built from the release tag fixture.",
+  ref: "default branch: main",
+  revision: "main-latest",
+  message: "This page was built from the repository's default branch.",
 };
 
 document.querySelector("#app").innerHTML = `
